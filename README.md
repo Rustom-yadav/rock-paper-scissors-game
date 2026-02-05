@@ -1,5 +1,6 @@
 # 🎮 Rock Paper Scissors Game
-
+## [Live Demo](https://rustom-yadav.github.io/rock-paper-scissors-game/)
+## [Github Repo Link](https://github.com/Rustom-yadav/rock-paper-scissors-game)
 ## Overview
 This project is a **Rock Paper Scissors game** built using **vanilla HTML, CSS, and JavaScript**.  
 The player competes against the computer, which makes a random choice each round.  
@@ -56,6 +57,3 @@ This project helps in understanding:
 
 ## License
 This project is licensed under the MIT License.
-
-## live demo 
-page link - (https://rustom-yadav.github.io/rock-paper-scissors-game/)
